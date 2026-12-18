@@ -114,7 +114,7 @@ fun SearchScreen(viewModel: SearchViewModel = hiltViewModel()) {
                 contentAlignment = Alignment.Center
             ) {
                 Text(
-                    text = "No results found for "${state.query}"",
+                    text = "No results found for \"${state.query}\"",
                     color = MaterialTheme.colorScheme.onSurfaceVariant
                 )
             }
