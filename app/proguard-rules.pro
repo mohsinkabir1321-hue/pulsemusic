@@ -1,0 +1,4 @@
+-keepattributes *Annotation*
+-keepclassmembers class com.pulsemusic.data.remote.** { *; }
+-dontwarn okhttp3.**
+-dontwarn okio.**

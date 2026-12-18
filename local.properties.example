@@ -1,0 +1,7 @@
+## Copy to local.properties (which is git-ignored).
+## Android Studio automatically sets sdk.dir.
+sdk.dir=/path/to/Android/Sdk
+
+# Optional: custom API keys for future providers (Audius read-only needs no key).
+AUDIUS_APP_NAME=PulseMusicAndroid
+JAMENDO_CLIENT_ID=
